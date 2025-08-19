@@ -1,0 +1,185 @@
+l.menu {
+  background: #fdf8f5;
+  padding: 80px 0;
+}
+
+.menu-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.menu-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #d4a5a5;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.menu-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: 300;
+}
+
+.menu-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.menu-category {
+  margin-bottom: 3rem;
+}
+
+.category-title {
+  font-size: 1.8rem;
+  color: #c48a8a;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 600;
+  position: relative;
+}
+
+.category-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(135deg, #d4a5a5, #c48a8a);
+  border-radius: 2px;
+}
+
+.cake-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.cake-card {
+  background: white;
+  border-radius: 15px;
+  padding: 0;
+  box-shadow: 0 5px 20px rgba(212, 165, 165, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(212, 165, 165, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.cake-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #d4a5a5, #c48a8a);
+}
+
+.cake-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(212, 165, 165, 0.2);
+}
+
+.cake-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.cake-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.cake-card:hover .cake-image img {
+  transform: scale(1.05);
+}
+
+.cake-info {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.cake-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.cake-description {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.cake-price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #d4a5a5;
+  background: rgba(212, 165, 165, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    padding: 60px 0;
+  }
+  
+  .menu-title {
+    font-size: 2.5rem;
+  }
+  
+  .menu-subtitle {
+    font-size: 1rem;
+  }
+  
+  .cake-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .cake-card {
+    padding: 1.5rem;
+  }
+  
+  .cake-name {
+    font-size: 1.2rem;
+  }
+  
+  .cake-description {
+    font-size: 0.9rem;
+  }
+  
+  .cake-price {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-header {
+    margin-bottom: 2rem;
+  }
+  
+  .menu-title {
+    font-size: 2rem;
+  }
+  
+  .category-title {
+    font-size: 1.5rem;
+  }
+  
+  .cake-card {
+    padding: 1rem;
+  }
+}

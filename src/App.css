@@ -1,0 +1,33 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+section {
+  padding: 80px 0;
+}
+
+section:nth-child(even) {
+  background-color: #faf6f3;
+}
+
+section:nth-child(odd) {
+  background-color: #fdf8f5;
+}
+
+/* Smooth scrolling offset for fixed header */
+section {
+  scroll-margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 0;
+    scroll-margin-top: 70px;
+  }
+}
