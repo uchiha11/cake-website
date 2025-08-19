@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cake-website/static/css/main.e13c69eb.css",
+    "main.js": "/cake-website/static/js/main.b71ad232.js",
+    "index.html": "/cake-website/index.html",
+    "main.e13c69eb.css.map": "/cake-website/static/css/main.e13c69eb.css.map",
+    "main.b71ad232.js.map": "/cake-website/static/js/main.b71ad232.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e13c69eb.css",
+    "static/js/main.b71ad232.js"
+  ]
+}
